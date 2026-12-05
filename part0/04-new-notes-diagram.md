@@ -1,7 +1,7 @@
 Language: ptbr
 
 # 0.4: Novo diagrama das notas
-0.4: Novo diagrama das notas
+## Enunciado
 Na seção Carregando uma página contendo JavaScript — revisão, a cadeia de eventos causada pela abertura da página https://studies.cs.helsinki.fi/exampleapp/notes é retratada como um diagrama de sequência.
 
 O diagrama foi feito como um arquivo GitHub Markdown usando a sintaxe Mermaid, como o exemplo a seguir:
@@ -45,6 +45,7 @@ Todas as informações necessárias para fazer este e os próximos dois exercíc
 
 Você pode fazer os diagramas com qualquer programa, mas talvez a maneira mais fácil e melhor de se fazer diagramas seja utilizando a sintaxe Mermaid, agora implementada em páginas Markdown do GitHub!
 
+## Resolução
 ```mermaid
 sequenceDiagram
     participant browser
@@ -52,6 +53,7 @@ sequenceDiagram
 
     browser->>server: POST https://studies.cs.helsinki.fi/exampleapp/new_note
     activate server
+
     Note right of browser: O navegador envia uma requisicao POST com o conteudo fornecido para o servidor
 
     browser->>server: GET https://studies.cs.helsinki.fi/exampleapp/notes
@@ -68,5 +70,6 @@ sequenceDiagram
     activate server
     server-->>browser: the JavaScript file
     deactivate server
+    
     Note right of browser: O navegador executa a funcao callback que renderiza as notas, inclusive a nova
 ```
