@@ -69,3 +69,27 @@ sequenceDiagram
     Note right of browser: Achei estranho, pois a logo já havia sido enviada pelo servidor no formato SVG, imagino que ela tenha sido reenviada para ficar numa qualidade melhor após as etapas anteriores terem sido realizadas
 ```
 
+## JavaScript
+### Tópicos Iniciais
+- O código JavaScript é escrito em arquivos com extensão `.js` que são executados ao emitir o comando ```node nome_do_arquivo.js```;
+- JavaScript também pode ser escrito, no formato de comandos, no console, digitando `node` no início da linha;
+
+### Variáveis
+Em JavaScript, existem algumas maneiras de se definir variáveis:
+
+```JavaScript
+const x = 1
+let y = 5
+
+console.log(x, y) // 1 5 são impressos
+y += 10
+console.log(x, y) // 1 15 são impressos
+y = 'algum texto'
+console.log(x, y) // 1 algum texto são impressos
+x = 4             // causará erro
+```
+
+- `const`: não define uma variável, mas uma *constante* no qual o valor não pode ser alterado;
+- `let`: define uma variável padrão, cujo valor pode ser alterado.
+
+> Observa-se que o tipo da variável ou constante não precisa ser definido manualmente, podendo variar no caso do let e reconhecido automaticamente no caso de ambos.
