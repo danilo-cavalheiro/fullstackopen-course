@@ -143,3 +143,43 @@ const [primeiro, segundo, ...resto] = t
 console.log(primeiro, segundo)  // 1 2 é impresso
 console.log(resto)          // [3, 4, 5] é impresso
 ```
+
+### Objetos
+Objetos são entidades que carregam propriedades e, em tempo de execução, completamente modificáveis. Um método muito comum é utilizando `objetos literais` *(object literals)*, onde as propriedades são listadas dentro de chaves:
+
+```JavaScript
+const objeto1 = {
+  nome: 'Arto Hellas',
+  idade: 35,
+  educacao: 'PhD',
+}
+
+const objeto2 = {
+  nome: 'Desenvolvimento de aplicações web Full Stack',
+  nivel: 'Estudos intermediários',
+  tamanho: 5,
+}
+
+const objeto3 = {
+  nome: {
+    primeiro: 'Dan',
+    ultimo: 'Abramov',
+  },
+  notas: [2, 3, 5, 3],
+  departamento: 'Universidade Stanford',
+}
+```
+
+> Os valores das propriedades podem ser de qualquer tipo: inteiros, strings, arrays, outros objetos, etc.
+
+As propriedades são referenciadas utiizando ```nome_objeto.nome_propriedade```.
+
+```JavaScript
+console.log(objeto1.nome)         // Arto Hellas é impresso
+const nomePropriedade = 'idade' 
+console.log(objeto1[nomePropriedade])    // 35 é impresso
+```
+
+Pode-se, também, adicionar novas propriedades em um objeto usando notação ```nome_objeto.nova_propriedade = 'valor'``` ou ```nome_objeto['nova_propriedade'] = 'valor'```. Quando o nome da propriedade é complexo (separado por espaço, por exemplo), utiliza-se a notação em colchetes, uma vez que o nome da propriedade é passado entre aspas simples, na notação com ponto isso não é possível.
+
+Objetos também podem ser definidos usando funções construtoras semelhante a outras linguagens de programação, como em `python` *(__init__)*. A partir da versão `ES6` foi adicionada a sintaxe para *classes* o que em alguns casos ajuda a estruturar classes orientadas a objetos.
