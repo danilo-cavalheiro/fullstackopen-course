@@ -93,3 +93,53 @@ x = 4             // causará erro
 - `let`: define uma variável padrão, cujo valor pode ser alterado.
 
 > Observa-se que o tipo da variável ou constante não precisa ser definido manualmente, podendo variar no caso do let e reconhecido automaticamente no caso de ambos.
+
+### Arrays
+Um array e alguns exemplos de uso:
+
+```JavaScript
+const t = [1, -1, 3]
+
+t.push(5)
+
+console.log(t.length)    // 4 é impresso
+console.log(t[1])        // -1 é impresso
+
+t.forEach(value => {
+    console.log(value)   // os números 1, -1,  3 e 5 são impressos
+})
+```
+
+> Apesar do array ter sido definido numa const, seu conteúdo pode ser modificado. Nesse caso, o objeto é sempre o mesmo (array), mas seu conteúdo pode ser diferente ao longo de tratativas.
+
+Há muitas métodos úteis definidos para arrays:
+- `forEach`: permite iterar através dos itens do array aplicando diferentes tratativas, semelhante ao `for` da linguagem `python`;
+- `concat`: permite criar um array a partir de um antigo e adicionar novos itens;
+```JavaScript
+const t = [1, -1, 3]
+
+const t2 = t.concat(5)
+
+console.log(t)  // [1, -1, 3] é impresso
+console.log(t2) // [1, -1, 3, 5] é impresso
+```
+- `.map`: permite transformar o conteúdo de um array em algo completamente diferente;
+```JavaScript
+const t = [1, 2, 3]
+
+const m1 = t.map(valor => valor * 2)
+console.log(m1)   // [2, 4, 6] é impresso
+
+const m2 = t.map(valor => '<li>' + valor + '</li>')
+console.log(m2)  
+// [ '<li>1</li>', '<li>2</li>', '<li>3</li>' ] é impresso
+```
+- `destructuring assignment`: permite decompor grupos e itens de arrays.
+```JavaScript
+const t = [1, 2, 3, 4, 5]
+
+const [primeiro, segundo, ...resto] = t
+
+console.log(primeiro, segundo)  // 1 2 é impresso
+console.log(resto)          // [3, 4, 5] é impresso
+```
