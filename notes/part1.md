@@ -69,6 +69,8 @@ sequenceDiagram
     Note right of browser: Achei estranho, pois a logo já havia sido enviada pelo servidor no formato SVG, imagino que ela tenha sido reenviada para ficar numa qualidade melhor após as etapas anteriores terem sido realizadas
 ```
 
+---
+
 ## JavaScript
 ### Tópicos Iniciais
 - O código JavaScript é escrito em arquivos com extensão `.js` que são executados ao emitir o comando ```node nome_do_arquivo.js```;
@@ -183,3 +185,56 @@ console.log(objeto1[nomePropriedade])    // 35 é impresso
 Pode-se, também, adicionar novas propriedades em um objeto usando notação ```nome_objeto.nova_propriedade = 'valor'``` ou ```nome_objeto['nova_propriedade'] = 'valor'```. Quando o nome da propriedade é complexo (separado por espaço, por exemplo), utiliza-se a notação em colchetes, uma vez que o nome da propriedade é passado entre aspas simples, na notação com ponto isso não é possível.
 
 Objetos também podem ser definidos usando funções construtoras semelhante a outras linguagens de programação, como em `python` *(__init__)*. A partir da versão `ES6` foi adicionada a sintaxe para *classes* o que em alguns casos ajuda a estruturar classes orientadas a objetos.
+
+### Funções
+Existem diferentes mandeiras de declarar funções, tais como `arrow functions`, `function declaration` e `function expression`.
+
+**Arrow Functions**
+Nas funções de seta, declaramos a função dentro de um `const` que recebe seu nome e, como valor, os ```(parâmetros) => {expressões}```:
+
+```JavaScript
+const soma = (p1, p2) => {
+  console.log(p1)
+  console.log(p2)
+  return p1 + p2
+}
+
+const resultado = soma(1, 5)
+console.log(resultado)          // imprime 6
+```
+
+Há também formas mais específicas de declarar funções, talvez mais simplificadas para trabalhar em alguns casos:
+
+```JavaScript
+// se houver apenas um parâmetro, descarta a necessidade de usar parênteses
+const quadrado = p => {
+  console.log(p)
+  return p * p
+}
+
+// se possuir apenas uma expressão, descarta a necessidade de usar chaves
+const quadrado = p => p * p
+```
+
+> O formato sem chaves é útil para manipular arrays usando o método `.map`.
+
+
+**Keyword: Function**
+Pode-se declarar funções, também, utilizando a palavra-chave `function`:
+
+```JavaScript
+// declaração de função
+function produto(a, b) {
+  return a * b
+}
+
+const resultado = produto(2, 6)     // resultado agora é 12
+
+// expressão de função
+const media = function(a, b) { // *média
+  return (a + b) / 2
+}
+
+const resultado = media(2, 5)
+// resultado agora é 3.5
+```
