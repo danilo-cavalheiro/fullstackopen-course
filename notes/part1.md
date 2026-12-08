@@ -238,3 +238,26 @@ const media = function(a, b) { // *média
 const resultado = media(2, 5)
 // resultado agora é 3.5
 ```
+
+### Classes
+Não há um mecanismo nativo de classes em JavaScript, porém, é possível simular classes orientadas a objetos:
+
+```JavaScript
+class Pessoa {
+  constructor(nome, idade) {
+    this.nome = nome
+    this.idade = idade
+  }
+  cumprimentar() {
+    console.log('olá, meu nome é ' + this.nome)
+  }
+}
+
+const adam = new Pessoa('Adam Ondra', 29)
+adam.cumprimentar()
+
+const janja = new Pessoa('Janja Garnbret', 23)
+janja.cumprimentar()
+```
+
+> O *this* é uma palavra-chave que se refere ao contexto de execução, podendo ser local (dentro da função) ou global.
