@@ -261,3 +261,30 @@ janja.cumprimentar()
 ```
 
 > O *this* é uma palavra-chave que se refere ao contexto de execução, podendo ser local (dentro da função) ou global.
+
+### Gerenciamento de eventos
+Gerenciadores de eventos são ações chamadas quando eventos específicos ocorrem várias vezes. A interação de um usuário com os diferentes elementos de uma página web pode causar uma coleção de vários tipos de eventos a serem acionados. Os gerenciadores de eventos são básicamente funções ou referências de funções definidos dentro de um componente, por exemplo, um ```<button />```. A seguir, um exemplo da utilização de um gerenciador de eventos para detectar cliques em um botão:
+
+```JavaScript
+const App = () => {
+  const [ contador, setContador ] = useState(0)
+  
+
+  const handleClique = () => {
+    console.log('clicado')
+  }
+
+  return (
+    <div>
+      <div>{contador}</div>
+
+      <button onClick={handleClique}>
+        mais+
+      </button>
+    </div>
+  )
+}
+```
+
+> O `useState(0)` trata-se de uma funcionalidade para lidar com componentes *stateful*, por exemplo, uma variável que não deve ser reiniciada ao carregar a página.
+
